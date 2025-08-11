@@ -1,0 +1,7 @@
+yt-dlp
+pydub
+wikipedia
+sounddevice
+numpy
+uuid
+scipy
